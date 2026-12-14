@@ -1,6 +1,5 @@
 ```markdown
 # SPARC Kinematic Scale Analysis (v13.0)
-
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![DOI](https://img.shields.io/badge/DOI-10.xxxx%2Fzenodo.xxxxxxx-blue)](https://doi.org/)
